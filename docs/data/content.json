@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:04:06+08:00",
+  "updatedAt": "2026-12-23T10:01:12+08:00",
   "training": [
     {
       "id": "item-09ca6c2fa453",
@@ -75,6 +75,25 @@
       "teacherResearchUse": "适合记录活动对象、活动形式、AI应用议题，以及可联系或观察的研究场景。"
     },
     {
+      "id": "item-286847689faf",
+      "title": "FITE Seminar Series - GenAI Opportunities and Challenges | Photo Gallery | News and Events | Faculty of Science - PolyU",
+      "source": "Google News - PolyU Teaching",
+      "date": "2024-01-18",
+      "publishedDate": "2024-01-18",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTdGSXRURDRVZld4WllKZ1p2UUk5UTBoRVFNV0FxM21Oc21uMUl0bDJla1Q4aWZSY1dwRHBodkx1SVZuWGJJeHFCY1YtRDBRS2lFSHNRUF85M25GMVYzOWZqMTdVQU9XWFlrV3E3T0FDbkVsb0xOVzI2dUhRQ2Z4VkpwVG5lOEUyOXJ6NkN2UTVnTHdxc1dIMHhndTJHcDN6TGNENXU0SWRnRS1nb0lmY1J1dmFtUQ?oc=5",
+      "summary": "FITE Seminar Series - GenAI Opportunities and Challenges | Photo Gallery | News and Events | Faculty of Scienc...",
+      "eventDate": "2024-01-18",
+      "category": "教师培训",
+      "tags": [
+        "AI培训与讲座",
+        "AI教育",
+        "Google发现"
+      ],
+      "cardIntro": "这个培训/讲座主要关于：FITE Seminar Series - GenAI Opportunities and Challenges | Photo Gallery | News and Events | Faculty of Scienc... 它来自 Google News - PolyU Teaching，可以帮助你判断香港学校、大学或教育机构正在关注哪些 AI 教学议题。 活动日期是 2024年1月18日，建议优先核对对象、地点、讲者、报名方式，以及是否适合作为教师 AI 研究的招募或观察现场。",
+      "researchValue": "可作为追踪 AI 培训、讲者、主办机构、大学公开讲座和潜在研究现场的资料。",
+      "teacherResearchUse": "适合记录活动对象、活动形式、AI应用议题，以及可联系或观察的研究场景。"
+    },
+    {
       "id": "item-aacc2489708c",
       "title": "July 5 AI in Education Seminar July 5, 2024",
       "source": "CUHK CLST",
@@ -111,26 +130,6 @@
       "teacherResearchUse": "适合记录活动对象、活动形式、AI应用议题，以及可联系或观察的研究场景。",
       "image": "https://www.fed.cuhk.edu.hk/cri/activity/cri20241120/index_files/vlb_thumbnails1/dsc04111.png",
       "cardIntro": "这个培训/讲座主要关于：-AI Orientations: Conceptualization, Measurement and Implications Professor Guan Yanjun (University of Notting... 它来自 CUHK CRI Events，可以帮助你判断香港学校、大学或教育机构正在关注哪些 AI 教学议题。 活动日期是 2024年11月20日，建议优先核对对象、地点、讲者、报名方式，以及是否适合作为教师 AI 研究的招募或观察现场。"
-    },
-    {
-      "id": "item-cb4acef4ec7d",
-      "title": "Professional Development Programmes for School Teachers: Teaching Mathematics with Artificial Intelligence",
-      "source": "CUHK CLST Teacher Training",
-      "date": "2025-01-01",
-      "publishedDate": "2025-01-01",
-      "url": "https://clst.fed.cuhk.edu.hk/professional-development/#course-item-4427e3b67b9d",
-      "summary": "Professional Development Programmes for School Teachers: Teaching Mathematics with Artificial Intelligence（课程周...",
-      "period": "2025-2026",
-      "category": "教师培训",
-      "tags": [
-        "AI培训与讲座",
-        "AI教育"
-      ],
-      "researchValue": "可作为追踪 AI 培训、讲者、主办机构、大学公开讲座和潜在研究现场的资料。",
-      "teacherResearchUse": "适合记录活动对象、活动形式、AI应用议题，以及可联系或观察的研究场景。",
-      "image": "https://clst.fed.cuhk.edu.hk/wp-content/uploads/2016/07/Unknown-1.jpeg",
-      "eventDate": "2025-01-01",
-      "cardIntro": "这个培训/讲座主要关于：（课程周... 它来自 CUHK CLST Teacher Training，可以帮助你判断香港学校、大学或教育机构正在关注哪些 AI 教学议题。 活动日期是 2025年1月1日，建议优先核对对象、地点、讲者、报名方式，以及是否适合作为教师 AI 研究的招募或观察现场。"
     },
     {
       "id": "item-5cadf4ccd7fa",
@@ -266,6 +265,26 @@
       "teacherResearchUse": "适合记录活动对象、活动形式、AI应用议题，以及可联系或观察的研究场景。",
       "image": "https://www.fed.cuhk.edu.hk/cri/activity/cri20251117/index_files/vlb_thumbnails1/dsc04528.png",
       "cardIntro": "这个培训/讲座主要关于：Mathematics Education Curriculum Reform in the United States from 1950 to 2025 Prof. Zalman Usiskin (The Unive... 它来自 CUHK CRI Events，可以帮助你判断香港学校、大学或教育机构正在关注哪些 AI 教学议题。 活动日期是 2025年11月17日，建议优先核对对象、地点、讲者、报名方式，以及是否适合作为教师 AI 研究的招募或观察现场。"
+    },
+    {
+      "id": "item-d2835177f8d3",
+      "title": "Provision of Services for Professional Teacher Training on Science Inquiry and Engineering Design with the Use of AI at the Primary Level",
+      "source": "CUHK CLST Teacher Training",
+      "date": "2026-01-01",
+      "publishedDate": "2026-01-01",
+      "url": "https://clst.fed.cuhk.edu.hk/professional-development/#course-item-87f82a8cd10c",
+      "summary": "Provision of Services for Professional Teacher Training on Science Inquiry and Engineering Design with the Use...",
+      "period": "2026-2028",
+      "eventDate": "2026-01-01",
+      "category": "教师培训",
+      "tags": [
+        "AI培训与讲座",
+        "AI教育"
+      ],
+      "cardIntro": "这个培训/讲座主要关于：Provision of Services for Professional Teacher Training on Science Inquiry and Engineering Design with the Use... 它来自 CUHK CLST Teacher Training，可以帮助你判断香港学校、大学或教育机构正在关注哪些 AI 教学议题。 活动日期是 2026年1月1日，建议优先核对对象、地点、讲者、报名方式，以及是否适合作为教师 AI 研究的招募或观察现场。",
+      "researchValue": "可作为追踪 AI 培训、讲者、主办机构、大学公开讲座和潜在研究现场的资料。",
+      "teacherResearchUse": "适合记录活动对象、活动形式、AI应用议题，以及可联系或观察的研究场景。",
+      "image": "https://clst.fed.cuhk.edu.hk/wp-content/uploads/2016/07/Unknown-1.jpeg"
     },
     {
       "id": "item-4b65f7b82647",
@@ -1003,7 +1022,7 @@
       "title": "Our Ednovations",
       "source": "CUHK CLST AI in Education",
       "date": "2021-01-01",
-      "publishedDate": "2026-12-22",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/research/rd-2/",
       "summary": "Our Ednovations",
       "category": "每日新闻",
@@ -1020,8 +1039,8 @@
       "id": "item-5e3ce5a060fc",
       "title": "Funded Projects",
       "source": "CUHK CLST AI in Education",
-      "date": "2025-01-01",
-      "publishedDate": "2026-12-22",
+      "date": "2026-01-01",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/research/funded-projects-2/",
       "summary": "Funded Projects",
       "category": "每日新闻",
@@ -1031,14 +1050,14 @@
       "cardIntro": "这条新闻主要介绍：Funded Projects 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
       "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。",
-      "period": "2025-2027"
+      "period": "2026-2028"
     },
     {
       "id": "item-b040c055a08b",
       "title": "STEM⁺ Lab",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/stem/",
       "summary": "STEM⁺ Lab",
       "category": "每日新闻",
@@ -1054,8 +1073,8 @@
       "id": "item-d2273b9a9bf7",
       "title": "Edputation Lab",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/edputators-3/",
       "summary": "Edputation Lab",
       "category": "每日新闻",
@@ -1071,8 +1090,8 @@
       "id": "item-726e65917fa8",
       "title": "Introduction",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/edputation-lab/",
       "summary": "Introduction",
       "category": "每日新闻",
@@ -1088,8 +1107,8 @@
       "id": "item-1578ab9491ef",
       "title": "Edputators",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/edputators/",
       "summary": "Edputators",
       "category": "每日新闻",
@@ -1105,8 +1124,8 @@
       "id": "item-37cbbebd0e97",
       "title": "AI in Education",
       "source": "CUHK CLST AI in Education",
-      "date": "2025-01-01",
-      "publishedDate": "2026-12-22",
+      "date": "2023-01-01",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/research/ai-in-education3/",
       "summary": "AI in Education",
       "category": "每日新闻",
@@ -1116,15 +1135,15 @@
       "cardIntro": "这条新闻主要介绍：AI in Education 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
       "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。",
-      "image": "https://clst.fed.cuhk.edu.hk/wp-content/uploads/2025/09/6724faa9-218e-434d-92f1-5f26a88d6801.jpg",
-      "period": "2025-2027"
+      "image": "https://clst.fed.cuhk.edu.hk/wp-content/uploads/2025/09/Picture4.jpg",
+      "period": "2023-2026"
     },
     {
       "id": "item-ee923366b36b",
       "title": "JC Projects",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/jc-stem/",
       "summary": "JC Projects",
       "category": "每日新闻",
@@ -1139,8 +1158,8 @@
       "id": "item-61c937fd4fba",
       "title": "JC-STEM",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://jc-cc-stem.hk/",
       "summary": "JC-STEM",
       "category": "每日新闻",
@@ -1155,8 +1174,8 @@
       "id": "item-8d50ddf8be0f",
       "title": "Network",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/network/",
       "summary": "Network",
       "category": "每日新闻",
@@ -1172,8 +1191,8 @@
       "id": "item-5f32b40e6203",
       "title": "Contact Us",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/contact-us/",
       "summary": "Contact Us",
       "category": "每日新闻",
@@ -1188,8 +1207,8 @@
       "id": "item-9397d34a9daa",
       "title": "Newsletters",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/newsletters/",
       "summary": "Newsletters",
       "category": "每日新闻",
@@ -1205,8 +1224,8 @@
       "id": "item-035c2dda3c4d",
       "title": "Programme Website",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://clst.fed.cuhk.edu.hk/aisci/",
       "summary": "Programme Website",
       "category": "每日新闻",
@@ -1223,8 +1242,8 @@
       "id": "item-498a6a3312a8",
       "title": "The Chinese University of Hong Kong",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://www.cuhk.edu.hk/",
       "summary": "The Chinese University of Hong Kong",
       "category": "每日新闻",
@@ -1241,8 +1260,8 @@
       "id": "item-e5ddf10cc078",
       "title": "Privacy Policy",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://www.cuhk.edu.hk/english/privacy.html",
       "summary": "Privacy Policy",
       "category": "每日新闻",
@@ -1257,8 +1276,8 @@
       "id": "item-688f9405cefb",
       "title": "Disclaimer",
       "source": "CUHK CLST AI in Education",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://www.cuhk.edu.hk/english/disclaimer.html",
       "summary": "Disclaimer",
       "category": "每日新闻",
@@ -1266,6 +1285,23 @@
         "AI教育"
       ],
       "cardIntro": "这条新闻主要介绍：Disclaimer 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
+      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
+      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
+    },
+    {
+      "id": "item-baa63834e3c5",
+      "title": "AI教育共享｜AI 360計劃：以科技驅動創新學習 - 香港01",
+      "source": "Google News - 香港01",
+      "date": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQWWwxekQ5QWtkZXBzZDlsTllmajdtSWw0QzNXZ0RhV1VXLUdUTXpOY0xDT2xYQVpDNkJldDNDQWdsRDhLQkdSczVBWnZ0dlJYNFA2clFXaDJIWFpaRjU4cjN0Y0dtVW5rUDlvelJ4cG9FdkVfNGlsTFdYWFozQXdoWDZqQl9KYjIySVFMT09XdkV2UFB2LVZ1NDBFZnkzUmtfaHNFdHljOFNVOXJKRzFhSjliRncwd1k0REFnWFNxelRBYXFNUThLaU1DQXVaNWxoVVVzenc3ZXJxN3NjeW5CQTRqNFlocGhuS1d4Q2t0TU01cW53bTVLYXoteDhXZlZtRjNPZ3U4YV9qUjVKTFV4OWc3NzN4bHJsb0FEcDZjTndIaTdvallsVUZVR2NKUUQ0bFlaT3hJbjQ3UmVOdTRzMExxOA?oc=5",
+      "summary": "AI教育共享｜AI 360計劃：以科技驅動創新學習 香港01",
+      "category": "每日新闻",
+      "tags": [
+        "AI教育",
+        "Google发现"
+      ],
+      "cardIntro": "这条新闻主要介绍：AI教育共享｜AI 360计划：以科技驅動创新学习 - 香港01 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
       "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     },
@@ -1301,6 +1337,23 @@
         "活动"
       ],
       "cardIntro": "这条新闻主要介绍：教师持續专业发展研讨会（10）：AI輔助備课──从教材製作到互動学习設计 - 香港教育城 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
+      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
+      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
+    },
+    {
+      "id": "item-706e33ea030b",
+      "title": "AI教育加速普及 全球市場迎增長機遇 - 香港01",
+      "source": "Google News - 香港01",
+      "date": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQnNMbUwyckNMdmdyMnNybWpVOEU0ZVNvNk5nemNheW5mRVVCUXRmZUNxUWFpUXJXV2N0SFFBM2tjaXF4VDRiWW9SQTIxUUlfUTZueTVRS0d1dHh1a3lIMjZHOFhmeTVoSVY4Z1lUYU9fX3Q4bzBUaHdhR0dRQ2ZNeGoyWE5XR0FwTlBlUTBlQWUyZUs4czlmeHppNW5jcTdMOEtLS25qOUtRSHRfQXpSLUtRMEt1Uk5ka2hnTEp1dmJhd0JHU2ZQMXZHcDJteUJkX3RJVzB0SC1ZZ1QtU2o2YTk0VllTYUJCRUVaZ1loZlZnTEF6WGJhZ09lYkZ2TnltemU3b2N1YXg5TWtySkJfdGU2c3A5ZzRGelUwSngtamV4enE2cUN6YW9OcVFKQQ?oc=5",
+      "summary": "AI教育加速普及 全球市場迎增長機遇 香港01",
+      "category": "每日新闻",
+      "tags": [
+        "AI教育",
+        "Google发现"
+      ],
+      "cardIntro": "这条新闻主要介绍：AI教育加速普及 全球市场迎增長机遇 - 香港01 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
       "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     },
@@ -1683,6 +1736,24 @@
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     },
     {
+      "id": "item-b370fdf75823",
+      "title": "學生創新大賽2026/27培訓系列—AI應用工作坊 - 香港教育城",
+      "source": "Google News - EdCity",
+      "date": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PcUdVZGloUF9JSnFybjJLSWtoY0RjR1pBTUt6R2ZxSExRNV9DTXZxZWd0WjJvM3AyZ1o5cmJzTEcwcTU2QzF5NkZIQ2c1UQ?oc=5",
+      "summary": "學生創新大賽2026/27培訓系列—AI應用工作坊 香港教育城",
+      "category": "每日新闻",
+      "tags": [
+        "AI教育",
+        "Google发现",
+        "活动"
+      ],
+      "cardIntro": "这条新闻主要介绍：学生创新大賽2026/27培训系列—AI应用工作坊 - 香港教育城 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
+      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
+      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
+    },
+    {
       "id": "item-e18dca9a560a",
       "title": "生產力局辦展覽 展示最新AI教育科技方案及智慧教學應用 - TVB",
       "source": "Google News - TVB",
@@ -1939,6 +2010,23 @@
         "Google发现"
       ],
       "cardIntro": "这条新闻主要介绍：WAIC 2027｜諾獎得主：AI+科学才是未来 勉勵香港学生擁抱不確定 - 香港01 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
+      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
+      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
+    },
+    {
+      "id": "item-f03fa1e72696",
+      "title": "港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障礙篩查與個人化學習支援的人工智能系統I-DID新聞發佈會 - The University of Hong Kong (HKU)",
+      "source": "Google News",
+      "date": "2026-12-11",
+      "publishedDate": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOS1ExMUpMVW14akNSZFlUOWxRTU9YXzZNdXVlbjBDak1qcWVnVEtQTktBU0lQRGdXRERXWkhEem1ObU5BeGlZclBzX3FXRGVhU29oRl9lT09rc1R0c2M0eV9XVll4QllRMjcwSHRHWjZjNjAxdVlVSC1hTFV2Z0VqVGRaR2ZveklXblBqcUdXb0VNb2hOTWwzbXJLZGUxd1Y4U0xScTdXZElFNWtFQjVIOXNNVmV5V0pEY3JEUV9HYUVBVFU3UE9rMHNud2NxMTBIT1NBS3ZQQWpObnEweWFMLURkX3VhdHV3R2MtUWtKY0lhUWoyNkV0UEQxZEZXRFFfNXczdkR6cnNGX01ZYXFsbEZHQ2E1SE4wUDd0MTdqSXUzeWt3Um5kQ1praU15bmFMU1BZb3FlN2RiNm1LcTN2SUxUTjlIdGNxcVVaNWx4T05mUUhYUlIwc292VllpR1hNZnhlSjgwY0hRUQ?oc=5",
+      "summary": "港大教育學院團隊研發全港首個獲美國和香港專利、集成中英雙語讀寫障礙篩查與個人化學習支援的人工智能系統I-DID新聞發佈會 The University of Hong Kong (HKU)",
+      "category": "每日新闻",
+      "tags": [
+        "AI教育",
+        "Google发现"
+      ],
+      "cardIntro": "这条新闻主要介绍：港大教育学院團隊研发全港首个獲美国和香港专利、集成中英雙語讀寫障礙篩查与个人化学习支援的人工智能系统I-DID新聞发布会 - The University of Hong Kong (HKU) 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
       "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     },
@@ -2279,77 +2367,45 @@
       "cardIntro": "这条新闻主要介绍：AI教育共享｜AI時代的课堂，教学法才是核心 - 香港01 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
       "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
-    },
-    {
-      "id": "item-247ec2bb83df",
-      "title": "恒大向逾2,000名畢業生獲頒學位新校長莫家豪勉畢業生以AI為夥伴發揮人文特質- 教育科研 - 香港文匯報",
-      "source": "Google News",
-      "date": "2026-12-03",
-      "publishedDate": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NenMxMzhzMWF2NHUzNWo0dkF3YV9tU0lJWUo4eGVORXQxRngwN1c5bkh1N2VHN3RVdzRmRl8ySWpMbi1ta21aSllBaEtQX21oYnpZWW5tS1REemZQQzFnYVN3MlRXdEc1RmZIRXd1UGlaZVFCNXVr?oc=5",
-      "summary": "恒大向逾2,000名畢業生獲頒學位新校長莫家豪勉畢業生以AI為夥伴發揮人文特質- 教育科研 香港文匯報",
-      "category": "每日新闻",
-      "tags": [
-        "AI教育",
-        "Google发现"
-      ],
-      "cardIntro": "这条新闻主要介绍：恒大向逾2,000名畢业生獲頒学位新校長莫家豪勉畢业生以AI为夥伴发揮人文特質- 教育科研 - 香港文匯报 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
-      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
-      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
-    },
-    {
-      "id": "item-c2cbc460b224",
-      "title": "Creating and Sustaining the Judgement Space: Professional Judgement and Dialogic Inquiry in AI-Supported Higher Education",
-      "source": "CUHK CRI",
-      "date": "2026-12-08",
-      "publishedDate": "2026-12-02",
-      "url": "https://www.fed.cuhk.edu.hk/cri/activity/cri20261202/",
-      "summary": "Creating and Sustaining the Judgement Space: Professional Judgement and Dialogic Inquiry in AI-Supported Highe...",
-      "category": "每日新闻",
-      "tags": [
-        "AI教育"
-      ],
-      "cardIntro": "这条新闻主要介绍：Creating and Sustaining the Judgement Space: Professional Judgement and Dialogic Inquiry in AI-Supported Highe... 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
-      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
-      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。",
-      "image": "https://www.fed.cuhk.edu.hk/cri/activity/cri20261202/index_files/vlb_thumbnails1/dsc05799.png"
-    },
-    {
-      "id": "item-39058556860b",
-      "title": "教大知識交流中心夥業界推出人工智能機械人控制師認證課程 推動AI教育應用培育未來創科人才 - 大公文匯網",
-      "source": "Google News",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zajRyZTBsTXdMTklFVDVCTk5oUl9vN2lNTUNSQTUzeGp6NlFnU01OMnZtR05VWEtZVzAwbWc4R0Jobl9nZGNPWmZWNHlXREswcXA1azM3c1F1Qkp0WWxBR1haRGdIT0NZWVNqNmc3dHg?oc=5",
-      "summary": "教大知識交流中心夥業界推出人工智能機械人控制師認證課程 推動AI教育應用培育未來創科人才 大公文匯網",
-      "category": "每日新闻",
-      "tags": [
-        "AI教育",
-        "Google发现"
-      ],
-      "cardIntro": "这条新闻主要介绍：教大知识交流中心夥业界推出人工智能机械人控制师认证课程 推動AI教育应用培育未来创科人才 - 大公文匯网 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
-      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
-      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
-    },
-    {
-      "id": "item-e465f9228d72",
-      "title": "《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用 - 香港01",
-      "source": "Google News",
-      "date": "2026-12-02",
-      "publishedDate": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQQUE2MklFcGZmSzI1MVRIdlFMVlhIR2lBaXozZVZWUFdhdmJ5VHRrdzZVS3pfZTF1RTBJMHRQdmttTzZ3TE1HNTlXbkRra3B2RWRrcVAtSEpaS0hVZ2VJQ0ZDc3hjREtkc0dMUFpqeVhPUTRiWjBfTU0xSC1mTDhaTE5RVS1ncHR3cms4UXFkeVNwYWs4dnRXT3ZpZnZrRmhuV0dlMGdtaXpRZFdHUmxTSUtLbi1fVGozcnQzYjMtUWcxV01udHpqWnotNkRTVDlzZ3RuWmtSU2NqOHd1Ym5hNUxaSy1odVdyZkVsZVFrbDUtNnBmVE9tZ2YwSFlqQ1BEa3dVcTROM2U5blZoOHJyMXJ3M1c5MXcySFRObGFPRzB1U3doXzk2T0UyWjl4R0Fib1haNUNSVkZKLXdSdndIV1NRNDBZcVdwTUhOZUQ5NmpXbndnMWl1SkppX3dGaExRTXBOUFIxZDBRa0tGRWlEendqN1ZJeFRUT0ZTS1JqcGp3MDZ2VWptc3pxWjE?oc=5",
-      "summary": "《香港01》邀HKtag張詩翱到蒙養學校 講解校園如何實踐AI智用 香港01",
-      "category": "每日新闻",
-      "tags": [
-        "AI教育",
-        "Google发现"
-      ],
-      "cardIntro": "这条新闻主要介绍：《香港01》邀HKtag張詩翱到蒙養学校 讲解校園如何实践AI智用 - 香港01 它可用于了解香港 AI 教育、学校实践、教育科技应用或社会讨论的最新动态。阅读时可以重点留意涉及的学校/机构、教师或学生对象、AI 工具或政策背景，以及它对教师 AI 研究可能提供的场景线索。",
-      "researchValue": "可作为香港 AI 教育发展、学校应用和教育科技趋势的新闻线索。",
-      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     }
   ],
   "policies": [
+    {
+      "id": "item-207d917a1e39",
+      "title": "Programme Website",
+      "source": "CUHK CLST AI in Education",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "url": "https://clst.fed.cuhk.edu.hk/evqef/",
+      "summary": "Programme Website",
+      "category": "政策",
+      "tags": [
+        "AI教育",
+        "政策"
+      ],
+      "cardIntro": "这条政策信息主要说明：Programme Website 它可以帮助你观察香港 AI 教育政策、学校执行、资源投入和教师专业发展之间的关系。建议关注政策提到的机构、对象、时间点和实施要求，之后可用于整理政策时间线。",
+      "researchValue": "可用于建立香港 AI 教育政策时间线，并分析政策如何影响教师专业发展。",
+      "teacherResearchUse": "适合分析教师培训需求、学校执行压力和 AI 素养框架的形成。",
+      "image": "https://clst.fed.cuhk.edu.hk/evqef/wp-content/uploads/2026/07/Banner_20260723-1.jpg"
+    },
+    {
+      "id": "item-8dc8f2852d5c",
+      "title": "【AI素養】青識教育辦AI素養優秀學生選舉 小學、初中和高中三組結果出爐 優秀得獎者可獲全額資助赴新加坡交流 - LOOOP MEDIA LIMITED",
+      "source": "Google News",
+      "date": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPYTZKbUhmZ3JRSlgtdUpDOEljNmltYzVrQnVwbVBQVkxtMkZIbDloU0JlUkUwNmlNUGh0YWJ4dW1pS1lUMnJoVGhhUGVVS1hwZDVwbUUtcUNNeHhMbnJBMHJkeHhrYXZEdDdIVHFRbDVFUFB6T1F0N21JTGtkeFpfcFZkWXlPQU96OUlOZXlrVTVwNTlzemVQRU54aV9adG9WS1pMb1FRczc3M0o4ZmVhSGU0Yi1jMHZkRDI4MnVkUWtPcElzc0NDZnZ5NzBfTGY2dU5IS0dXUUYxdGtIN3RVYm5hSW1NSGdYbUlfeUVzN3J2RXRjUXVKVmE0YW9qYVNlcTYyWHowNHJQSGduQndQVDlqZVlBSVFBY2NTeXNYVlUzM3ROU3pTZ3VKXzFFSVk2NFh2cnFwSTNadmtfWTFwcTgxd21TeHhjcFUzZGFPRTBOcDg0ZE9adU0tSU8zekttMWtPLU91SElNV0stODNMbWxKdzZpcTNHZjR1N2gyYjRZMGhkYVZlQ0xVQk5iQmNjUWttYUZyZWltcDNxcDN5NmpLMzRpWHRqMXNoQ2lDakM1Z21Fb0lxbGVycENwUEMxWkp3TnJHUW5iMWlTbnM5MDNlOTBFdjhyOTRtMjJiQ2NzUDJCRUdoeFJvR3VTVF9QckVsMndMZGpWa194eHk5TEpZY1d3eHVWMFdhLVUtaGdqZm84MFpPZmY0ZGlVcGpmRUxjanNvLUFwWnlWUGJ3Sy1kZTA5ZnNkNVBBUTI1SzdSNzZ5RG0waG54bnhNdTB6Zzc3ZTA0VmJpUTRuSHlFOGZrNEU4a1BxX2UxaDVWRjFPb2FoNWNGYUpNWE1rSVBEVXR1alhCX0FEYUZBT1ZGM3IzYktMN2Vjc2pNUmtyOA?oc=5",
+      "summary": "【AI素養】青識教育辦AI素養優秀學生選舉 小學、初中和高中三組結果出爐 優秀得獎者可獲全額資助赴新加坡交流 LOOOP MEDIA LIMITED",
+      "category": "政策",
+      "tags": [
+        "AI教育",
+        "Google发现",
+        "政策"
+      ],
+      "cardIntro": "这条政策信息主要说明：【AI素養】青识教育办AI素養優秀学生选舉 小学、初中和高中三组結果出爐 優秀得獎者可獲全額资助赴新加坡交流 - LOOOP MEDIA LIMITED 它可以帮助你观察香港 AI 教育政策、学校执行、资源投入和教师专业发展之间的关系。建议关注政策提到的机构、对象、时间点和实施要求，之后可用于整理政策时间线。",
+      "researchValue": "可用于建立香港 AI 教育政策时间线，并分析政策如何影响教师专业发展。",
+      "teacherResearchUse": "适合分析教师培训需求、学校执行压力和 AI 素养框架的形成。"
+    },
     {
       "id": "item-6e1705f5e282",
       "title": "「人工智能素養培訓合作計劃」合作備忘錄簽署儀式及首場培訓講座 - 香港教育城",
@@ -3419,42 +3475,6 @@
       "cardIntro": "这条政策信息主要说明：教联会支持教育新蓝图：聚焦北都大学城及AI赋能教学与愛国主義教育 - hkcd.com.hk 它可以帮助你观察香港 AI 教育政策、学校执行、资源投入和教师专业发展之间的关系。建议关注政策提到的机构、对象、时间点和实施要求，之后可用于整理政策时间线。",
       "researchValue": "可用于建立香港 AI 教育政策时间线，并分析政策如何影响教师专业发展。",
       "teacherResearchUse": "适合分析教师培训需求、学校执行压力和 AI 素养框架的形成。"
-    },
-    {
-      "id": "item-5a52ab49a782",
-      "title": "香港首份《五年規劃》公布同日 教育局聯同騰訊在港啟動「AI for All」 - 香港商报",
-      "source": "Google News",
-      "date": "2026-09-17",
-      "publishedDate": "2026-09-17",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80ZHV3elhpVTFabW5MdzJPeC05VkNEQmV6Z1BZOGJDdFpsMEd5UzNISFVBVThHb2w3VHlqTU9yVTNaQ250WllOOUtfRW4tM2tiaTBOM05kLTZwbnZjOHc?oc=5",
-      "summary": "香港首份《五年規劃》公布同日 教育局聯同騰訊在港啟動「AI for All」 香港商报",
-      "category": "政策",
-      "tags": [
-        "AI教育",
-        "Google发现",
-        "政策"
-      ],
-      "cardIntro": "这条政策信息主要说明：香港首份《五年規划》公布同日 教育局联同騰讯在港启動「AI for All」 - 香港商报 它可以帮助你观察香港 AI 教育政策、学校执行、资源投入和教师专业发展之间的关系。建议关注政策提到的机构、对象、时间点和实施要求，之后可用于整理政策时间线。",
-      "researchValue": "可用于建立香港 AI 教育政策时间线，并分析政策如何影响教师专业发展。",
-      "teacherResearchUse": "适合分析教师培训需求、学校执行压力和 AI 素养框架的形成。"
-    },
-    {
-      "id": "item-bc5ba2a0ea48",
-      "title": "【700】教育局聯同騰訊推「AI for All」辦中小學生AI賽事 發布教師AI課程 - 香港經濟日報HKET",
-      "source": "Google News",
-      "date": "2026-09-17",
-      "publishedDate": "2026-09-17",
-      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNUmEyZDMwRlcxOVJlc0pWX0JXYjlNbmotVzlaMHlzaDM4b0JJVnpOd2IzSC1qNlNqbTVTMGVEYlhwNGhmWmtYa0ZRalp5bk1QRUlQVTUyTElZdVBHSGFpNUFpUUQ5OGc5ZTA5U0JWN3dFWjJ6OUxOUVNVZ1hHemJHQW5zOW1PbGJ1aVJ3N3VqQzJudk9LV0FOWHdNdHVPQlB1VTNSd19OTTdHUm1wRTM2MmUteWNqU1lCNmZVWk4wMXFjLUFYN0ZRLWpRUmlLZE9LUU5JOUZBSEZzNEplQjhmUFdKSHNiczh1MXB5eGJkRURtZjgwQTNzTFBPSUN5dnlaUVA4TVU3bkpVd2drVjJUcTF5YnRxMS1fWHZPN1VEWUg1OFVHYWFkZ0ROSGJBSjVPcXdPeDlhY2NlZlhnZHhQWXk4STh1Ty1sRmRIMXo2Zk5oR2M4Vlo2LUVYS3c1MmkxZ2gxbzBiTTdMMlJDa2JwTXYyOG5pV1YycGdzN2NVZDJmUGswWDhzN1ZxbkNlejRnRHB3azVpS2VkUlJoRHV1eHlERzRqNWNmVll2QmJiOGl0QQ?oc=5",
-      "summary": "【700】教育局聯同騰訊推「AI for All」辦中小學生AI賽事 發布教師AI課程 香港經濟日報HKET",
-      "category": "政策",
-      "tags": [
-        "AI教育",
-        "Google发现",
-        "政策"
-      ],
-      "cardIntro": "这条政策信息主要说明：【700】教育局联同騰讯推「AI for All」办中小学生AI賽事 发布教师AI课程 - 香港經濟日报HKET 它可以帮助你观察香港 AI 教育政策、学校执行、资源投入和教师专业发展之间的关系。建议关注政策提到的机构、对象、时间点和实施要求，之后可用于整理政策时间线。",
-      "researchValue": "可用于建立香港 AI 教育政策时间线，并分析政策如何影响教师专业发展。",
-      "teacherResearchUse": "适合分析教师培训需求、学校执行压力和 AI 素养框架的形成。"
     }
   ],
   "events": [],
@@ -3464,8 +3484,8 @@
       "id": "item-9994668568ee",
       "title": "LinkedIn 搜索入口：香港AI教育",
       "source": "LinkedIn 搜索入口",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fposts+%E9%A6%99%E6%B8%AF+AI+%E6%95%99%E8%82%B2+%E6%95%99%E5%B8%AB+%E5%9F%B9%E8%A8%93+OR+%E8%AC%9B%E5%BA%A7+OR+%E5%B7%A5%E4%BD%9C%E5%9D%8A",
       "summary": "打开 Google 搜索，查看 LinkedIn 上与 LinkedIn 搜索入口：香港AI教育 相关的公开线索。",
       "kind": "linkedin-shortcut",
@@ -3482,8 +3502,8 @@
       "id": "item-c6df6ace0ae0",
       "title": "LinkedIn 搜索入口：HK AIED",
       "source": "LinkedIn 搜索入口",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fposts+Hong+Kong+AI+education+teacher+training+workshop+seminar",
       "summary": "打开 Google 搜索，查看 LinkedIn 上与 LinkedIn 搜索入口：HK AIED 相关的公开线索。",
       "kind": "linkedin-shortcut",
@@ -3500,8 +3520,8 @@
       "id": "item-8ef90b80e79a",
       "title": "LinkedIn 搜索入口：EdTech HK",
       "source": "LinkedIn 搜索入口",
-      "date": "2026-12-22",
-      "publishedDate": "2026-12-22",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
       "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fposts+Hong+Kong+EdTech+AI+learning+teaching",
       "summary": "打开 Google 搜索，查看 LinkedIn 上与 LinkedIn 搜索入口：EdTech HK 相关的公开线索。",
       "kind": "linkedin-shortcut",
@@ -3511,6 +3531,23 @@
         "LinkedIn"
       ],
       "cardIntro": "这条公开线索可能涉及：打开 Google 搜索，查看 LinkedIn 上与 LinkedIn 搜索入口：EdTech HK 相关的公开线索。 它通常来自 Google 或 LinkedIn 可公开发现的结果，适合用来补充正式新闻和机构网页之外的活动、人物、项目或机构线索。建议人工点开核对来源可靠性，再决定是否纳入研究记录。",
+      "researchValue": "这是补充发现线索，适合人工点开核对后再纳入正式资料库。",
+      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
+    },
+    {
+      "id": "item-7c33fe9c5342",
+      "title": "2026 was the year I changed direction — and found that my past work came with me. After years in employee engagement, employee experience and diversity & inclusion, I joined Junior Achievement Hong Kong about six months ago, moving into youth educa - LinkedIn",
+      "source": "LinkedIn 公开线索 - 香港AI教育",
+      "date": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDJpU1g2Z21YUWg5dFpYX3lUVWpKMFFUMTV1TklXTGZfWDllV3prYVkzY1VpclVpcHM2Y0hvVjAxeXBxT1g3STBmblcyNGIwY0xVOTVVUG1PZmNHamdsSmVwTFctRy1saUJuZzFRdjJRbG9wdlZ0YWw2R21VRDlhTFRYaG5ubW9NaHB1UmdLbk95LUQ4ZTFFY3N5V1dXcGNwU3dFZTRXU3RiazNRakV2aDNxaWk4TjAwWERiMEQ1Szd2UQ?oc=5",
+      "summary": "2026 was the year I changed direction — and found that my past work came with me. After years in employee enga...",
+      "category": "发现",
+      "tags": [
+        "AI教育",
+        "LinkedIn"
+      ],
+      "cardIntro": "这条公开线索可能涉及：2026 was the year I changed direction — and found that my past work came with me. After years in employee enga... 它通常来自 Google 或 LinkedIn 可公开发现的结果，适合用来补充正式新闻和机构网页之外的活动、人物、项目或机构线索。建议人工点开核对来源可靠性，再决定是否纳入研究记录。",
       "researchValue": "这是补充发现线索，适合人工点开核对后再纳入正式资料库。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     },
@@ -3838,6 +3875,23 @@
         "LinkedIn"
       ],
       "cardIntro": "这条公开线索可能涉及：Celebrating Mentorship, Innovation and New Beginning at HKBU Business Mentorship Programme - LinkedIn 它通常来自 Google 或 LinkedIn 可公开发现的结果，适合用来补充正式新闻和机构网页之外的活动、人物、项目或机构线索。建议人工点开核对来源可靠性，再决定是否纳入研究记录。",
+      "researchValue": "这是补充发现线索，适合人工点开核对后再纳入正式资料库。",
+      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
+    },
+    {
+      "id": "item-593916c025bd",
+      "title": "The Power of Consistency: Fourth Quarter Completed – A Full Year Milestone! 🎉💪 🗓️ Period: 2026.08 - 2026.11 Just like that, I’ve officially maintained this fitness journey for a whole year! Looking back at the second half of the year, my body really wanted to h - LinkedIn",
+      "source": "LinkedIn 公开线索 - 香港AI教育",
+      "date": "2026-11-22",
+      "publishedDate": "2026-11-22",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV2ZlZ21iUWN1dlRGOThHVGVCNXVldVU3UHV5N1lYZUhEU0tFQ1NUTnR2ZjFfUHZiUjRGMzMzSGgwOXNRWDVmR3YtdXdZS0FFSVE4Z3dtdGR5R1R2VmVPWXlzX3FhUWNNSzdjTVNqZEJIZldjX25kZHVTOGo0SFZiSUx0NXlsNWZ2RGs2VGJKbVlENzF6d3BRTHAyekxDTE5PbmYwYVJxZ1BMWUhWdDhoMFZ0QjBtYzhCdFNpU0Z2OXJtNlgzc1ZLSllLLWw0YmNzeHBIaWxuSENTMDluVkFIQ3NJZXR6bmxLY256ZTJFcFlhSjd4a3RXcm0xTUExZDFSRi1OT09fVzA?oc=5",
+      "summary": "The Power of Consistency: Fourth Quarter Completed – A Full Year Milestone! 🎉💪 🗓️ Period: 2026.08 - 2026.11 Ju...",
+      "category": "发现",
+      "tags": [
+        "AI教育",
+        "LinkedIn"
+      ],
+      "cardIntro": "这条公开线索可能涉及：The Power of Consistency: Fourth Quarter Completed – A Full Year Milestone! 🎉💪 🗓️ Period: 2026.08 - 2026.11 Ju... 它通常来自 Google 或 LinkedIn 可公开发现的结果，适合用来补充正式新闻和机构网页之外的活动、人物、项目或机构线索。建议人工点开核对来源可靠性，再决定是否纳入研究记录。",
       "researchValue": "这是补充发现线索，适合人工点开核对后再纳入正式资料库。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     },
@@ -4458,40 +4512,6 @@
         "LinkedIn"
       ],
       "cardIntro": "这条公开线索可能涉及：I am pleased to share that I had the opportunity to discuss youth digital well-being on local meida - TVB’s Ne... 它通常来自 Google 或 LinkedIn 可公开发现的结果，适合用来补充正式新闻和机构网页之外的活动、人物、项目或机构线索。建议人工点开核对来源可靠性，再决定是否纳入研究记录。",
-      "researchValue": "这是补充发现线索，适合人工点开核对后再纳入正式资料库。",
-      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
-    },
-    {
-      "id": "item-aa85e49a9b3e",
-      "title": "[𝐋𝐢𝐦𝐢𝐭𝐞𝐝 𝐏𝐥𝐚𝐜𝐞𝐬 𝐀𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞] 𝐓𝐮𝐫𝐧 𝐀𝐈 𝐚𝐧𝐝 𝐑𝐨𝐛𝐨𝐭𝐢𝐜𝐬 𝐢𝐧𝐭𝐨 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐀𝐝𝐯𝐚𝐧𝐭𝐚𝐠𝐞 Following the successful launch of the programme in March, HKU Business School – Executive Education is proud to partner once again with HKPC - H - LinkedIn",
-      "source": "LinkedIn 公开线索 - EdTech HK",
-      "date": "2026-10-09",
-      "publishedDate": "2026-10-09",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ0R0MVNEVmpUQ2l3N19Xa1dPcFcyMnNqbEJXdWQwSzJib3FscVNYNGlmcTVSTDdDLUtKMjZkTDFqT3hTTVZNaFF2MWhHYWdCeXBVd2E5MHoyb2Y2Sm1mRzVXU1IzZVFINWkwdzhaNEE4d09sOU9NOGZuY25GYUlybVNpaUhVRERNa3Jtdy1Wb2dqYzlISHFxbm1aVXJzSndvc0hjTkt1UEdycHRVakxtem9OS0lfaEtNU2VsY0lFQkh0dlBJZEw2X1NVVW1lYThacUY1VjBOMzliZUlzUllsVUozUVpGaFU?oc=5",
-      "summary": "[𝐋𝐢𝐦𝐢𝐭𝐞𝐝 𝐏𝐥𝐚𝐜𝐞𝐬 𝐀𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞] 𝐓𝐮𝐫𝐧 𝐀𝐈 𝐚𝐧𝐝 𝐑𝐨𝐛𝐨𝐭𝐢𝐜𝐬 𝐢𝐧𝐭𝐨 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐀𝐝𝐯𝐚𝐧𝐭𝐚𝐠𝐞 Following the successful launch of the...",
-      "category": "发现",
-      "tags": [
-        "AI教育",
-        "LinkedIn"
-      ],
-      "cardIntro": "这条公开线索可能涉及：[𝐋𝐢𝐦𝐢𝐭𝐞𝐝 𝐏𝐥𝐚𝐜𝐞𝐬 𝐀𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞] 𝐓𝐮𝐫𝐧 𝐀𝐈 𝐚𝐧𝐝 𝐑𝐨𝐛𝐨𝐭𝐢𝐜𝐬 𝐢𝐧𝐭𝐨 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐀𝐝𝐯𝐚𝐧𝐭𝐚𝐠𝐞 Following the successful launch of the... 它通常来自 Google 或 LinkedIn 可公开发现的结果，适合用来补充正式新闻和机构网页之外的活动、人物、项目或机构线索。建议人工点开核对来源可靠性，再决定是否纳入研究记录。",
-      "researchValue": "这是补充发现线索，适合人工点开核对后再纳入正式资料库。",
-      "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
-    },
-    {
-      "id": "item-793bed37b116",
-      "title": "Impact of Short-Term Volunteer Teaching Activities in Rural Areas on the Personal Development of Chinese Tourism and Hospitality University Students - LinkedIn",
-      "source": "LinkedIn 公开线索 - EdTech HK",
-      "date": "2026-10-09",
-      "publishedDate": "2026-10-09",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDQ0S1B3bm9MSjJTMkZEU2NmQXhBeVNSc0NIVGZoakRKeXhuTnJrUUgyZFhTRV9ySUo1YXRVX3duRkd5VzJORTVuNnMxczRxOXJFcl9RSUlXNzdIa25OSzhtQUlTbG40em9WM3pTeGJfZ2NNcURuMm5qcDZKdE9UTFB6YjduNmV6RkRndThOSHltUVhfOW1PNU0wVXlXaUtwZ0lKTm9IczJ5Wnp2ZlRRNzNMTnFwUXRCQy1SR3lSZmZqcUo5RmM2Sw?oc=5",
-      "summary": "Impact of Short-Term Volunteer Teaching Activities in Rural Areas on the Personal Development of Chinese Touri...",
-      "category": "发现",
-      "tags": [
-        "AI教育",
-        "LinkedIn"
-      ],
-      "cardIntro": "这条公开线索可能涉及：Impact of Short-Term Volunteer Teaching Activities in Rural Areas on the Personal Development of Chinese Touri... 它通常来自 Google 或 LinkedIn 可公开发现的结果，适合用来补充正式新闻和机构网页之外的活动、人物、项目或机构线索。建议人工点开核对来源可靠性，再决定是否纳入研究记录。",
       "researchValue": "这是补充发现线索，适合人工点开核对后再纳入正式资料库。",
       "teacherResearchUse": "适合观察教师 AI 使用环境、学校案例和社会讨论如何变化。"
     }
